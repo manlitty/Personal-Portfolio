@@ -1,0 +1,33 @@
+/* Styles for Portfolio */ 
+@font-face {
+    font-family: 'Montserrat';
+    src: url();
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* having a transparent background, naturey */
+}
+
+body{
+    background-color: #f2f2f2;
+}
+
+.logos {
+    overflow: hidden;
+    padding: 60px 0; /* top right bottom left (order of the property) */
+    background: white;
+}
+
+.logos-slide {
+    white-space: nowrap;
+}
+
+.logos-slide img {
+    height: 50px;
+    margin: 0 40px; /* added 40px left and right of each tag */
+}
+
